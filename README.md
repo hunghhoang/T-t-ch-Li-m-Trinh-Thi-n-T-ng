@@ -51,4 +51,4 @@
 
 <p dir="ltr">Liêm Trinh Thiên Tướng tại cung Tật Ách là một tổ hợp sao biểu thị sự kiên cường, khả năng vượt qua khó khăn và sự hỗ trợ lớn từ những người xung quanh. Người mang cách cục này thường có sức khỏe ổn định nếu biết duy trì lối sống lành mạnh và cân bằng giữa công việc và cuộc sống.</p>
 
-<p dir="ltr">Nếu bạn muốn tìm hiểu thêm về cách cục Liêm Trinh Thiên Tướng hoặc các yếu tố khác trong lá số Tử vi của mình, hãy ghé thăm <strong><a class="in-cell-link" href="https://glose.com/activity/66974ca7e2b0bb5be0f7d28e" target="_blank">Tra Cứu Lá Số Tử Vi</a></strong> để khám phá thêm nhiều thông tin hữu ích và chi tiết!</p>
+<p dir="ltr">Nếu bạn muốn tìm hiểu thêm về cách cục Liêm Trinh Thiên Tướng hoặc các yếu tố khác trong lá số Tử vi của mình, hãy ghé thăm <strong><a class="in-cell-link" href="[https://glose.com/activity/66974ca7e2b0bb5be0f7d28e](https://tealfeed.com/tracuulasotuvi)" target="_blank">Tra Cứu Lá Số Tử Vi</a></strong> để khám phá thêm nhiều thông tin hữu ích và chi tiết!</p>
